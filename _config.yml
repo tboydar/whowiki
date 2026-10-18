@@ -1,0 +1,18 @@
+title: WhoWiki
+tagline: 有興趣、厲害人物的百科
+description: 收集有趣、厲害、值得研究的人物 — 生平、成就、思維模式、語錄與來源。
+url: "https://tboydar.github.io"
+baseurl: "/whowiki"
+lang: zh-TW
+
+theme: minima
+
+header_pages:
+  - index.md
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-seo-tag
