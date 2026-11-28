@@ -13,7 +13,7 @@
 #
 # 環境變數：
 #   ZAI_TOKEN            z.ai API Key（沒設會自動讀 ~/.zshrc.secrets）
-#   WHO_WIKI_MODEL       指定 pi 模型，例如 glm-5.3-flash（預設用 pi 目前預設）
+#   WHO_WIKI_MODEL       指定 pi 模型，例如 glm-5.3-flash（預設沿用 pi 目前的模型）
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -36,7 +36,7 @@ load_key() {
 
 ensure_mcp() {
   load_key
-  # 每次重新註冊，讓輪替過的 key 立刻生效（.pi/ 已 gitignore）
+  # 每次重新註冊，讓輪替過的 key 立刻生效（.pi/ 已加入 .gitignore）
   pi mcp add -l "$MCP_NAME" --url "$MCP_URL" \
     --header "Authorization=Bearer $ZAI_TOKEN" >/dev/null
 }

@@ -16,7 +16,7 @@ updated: 2026-10-18
 - 1971 年生於南非普利托利亞，少年時自學程式設計，17 歲離家前往加拿大。
 - 1995 年與弟弟創辦 Zip2（城市指南網站），1999 年被 Compaq 收購，賺到第一桶金。
 - 隨後創辦 X.com（後來的 PayPal），2002 年 eBay 收購後退出。
-- 2002 年創立 SpaceX，2004 年主導投資並接手 Tesla；此後陆续加入 SolarCity、Neuralink、xAI，2022 年收購 Twitter（現 X）。
+- 2002 年創立 SpaceX，2004 年主導投資並接手 Tesla；此後陸續加入 SolarCity、Neuralink、xAI，2022 年收購 Twitter（現 X）。
 
 ## 成就
 

@@ -1,8 +1,10 @@
 ---
-layout: default
+layout: page
+title: English Name
 name: 中文名（English Name）
 fields: [領域1, 領域2]
 tags: [tag1, tag2]
+updated: YYYY-MM-DD
 ---
 
 # 中文名（English Name）

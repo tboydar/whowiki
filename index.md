@@ -27,4 +27,6 @@ permalink: /
 ./run.sh update <slug>                          # 抓最新資訊更新人物頁
 ./run.sh ask "<任何關於這些人物的問題>"            # 帶著整個 wiki 上下文問問題
 ./run.sh list                                   # 列出所有人物
+./run.sh sync-index                             # 重建本頁人物索引
+./run.sh serve                                  # 本地預覽 GitHub Pages（需要 Jekyll）
 ```

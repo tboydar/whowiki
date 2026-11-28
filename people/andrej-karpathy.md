@@ -51,4 +51,4 @@ updated: 2026-10-18
 - [Wikipedia — Andrej Karpathy](https://en.wikipedia.org/wiki/Andrej_Karpathy)
 - [karpathy.ai](https://karpathy.ai/)
 - [Neural Networks: Zero to Hero（YouTube 系列）](https://karpathy.ai/zero-to-hero.html)
-- [Software 2.0 博客原文](https://karpathy.medium.com/software-2-0-a64152b37c35)
+- [Software 2.0 部落格原文](https://karpathy.medium.com/software-2-0-a64152b37c35)
