@@ -9,7 +9,7 @@
 #   ./run.sh list                         列出所有人物
 #   ./run.sh sync-index                   由 people/*.md 重建 index.md 索引表
 #   ./run.sh serve                        本地預覽 GitHub Pages（Jekyll）
-#   ./run.sh deploy                       commit + push（Pages 自動部署）
+#   ./run.sh deploy                       提交已暫存的檔案並推送至遠端
 #
 # 環境變數：
 #   ZAI_TOKEN            z.ai API Key（沒設會自動讀 ~/.zshrc.secrets）
@@ -37,8 +37,11 @@ load_key() {
 ensure_mcp() {
   load_key
   # 每次重新註冊，讓輪替過的 key 立刻生效（.pi/ 已加入 .gitignore）
-  pi mcp add -l "$MCP_NAME" --url "$MCP_URL" \
-    --header "Authorization=Bearer $ZAI_TOKEN" >/dev/null
+  (
+    umask 077
+    pi mcp add -l "$MCP_NAME" --url "$MCP_URL" \
+      --header "Authorization=Bearer $ZAI_TOKEN" >/dev/null
+  )
 }
 
 run_pi() { # run_pi "<prompt>"
@@ -167,8 +170,11 @@ cmd_serve() {
 }
 
 cmd_deploy() {
-  [[ -n "$(git status --porcelain)" ]] || { echo "沒有變更可部署"; return; }
-  git add -A
+  if git diff --cached --quiet; then
+    echo "沒有已暫存的變更。請先用 git add 指定要發布的檔案。"
+    return 0
+  fi
+  git diff --cached --check
   git commit -m "whowiki: update ${1:-$(date +%F)}"
   git push
   echo "✅ 已推送，GitHub Pages 會自動重建"

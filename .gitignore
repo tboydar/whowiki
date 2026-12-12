@@ -6,3 +6,9 @@ vendor/
 .bundle/
 .pi/
 .DS_Store
+
+.env
+.env.*
+!.env.example
+!.env.sample
+.envrc

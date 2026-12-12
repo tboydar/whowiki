@@ -56,7 +56,17 @@ WhoWiki 是一個「厲害人物」百科 repo。每個人一篇 Markdown，整�
 ./run.sh serve                                  # 本地預覽 GitHub Pages（需要 Jekyll）
 ```
 
-`./run.sh deploy` 會把目前所有變更 `git add`、commit 並 push；執行前請先確認工作區內容都是你要發佈的變更。
+### 發布前檢查
+
+先選擇要公開的檔案，檢查暫存區，再提交並推送。以下用更新人物頁與索引為例。
+
+```bash
+git add -- people/andrej-karpathy.md index.md
+git diff --cached
+./run.sh deploy
+```
+
+`deploy` 只提交已暫存的變更，推送時也會包含分支上尚未推送的提交。請將包含金鑰的 `.pi/` 設定、個人筆記和未查證的草稿留在本機。
 
 ## 如何新增人物
 
